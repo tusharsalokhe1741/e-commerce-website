@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>BazaarHub – Multi-seller marketplace</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <b class="logo">Bazaar<i>Hub</i></b>
+  <button id="searchPill">⌕ <span>Search for products and shops</span></button>
+  <button class="sell" data-a="sell">Become a seller</button>
+  <button id="mute" data-a="mute" aria-label="Sound on or off">🔊</button>
+  <button class="ic" data-a="tab" data-id="wish" aria-label="Wishlist">♡</button>
+  <button class="ic desk" data-a="tab" data-id="profile">Account</button>
+  <button class="ic desk" data-a="tab" data-id="cart">Cart</button>
+  <div id="topnav" class="chips"></div>
+</header>
+<main id="view"></main>
+
+<nav id="nav" class="glass"><span id="ind"></span></nav>
+
+<div id="dim"></div>
+<section id="palette" role="dialog" aria-label="Search">
+  <div class="fade">
+    <div class="field"><input id="q" placeholder="Search products or shops" autocomplete="off"><button data-a="close" aria-label="Close">✕</button></div>
+    <div id="qchips" class="chips"></div>
+    <div id="results"></div>
+  </div>
+</section>
+<section id="sheet" class="glass" role="dialog"><div class="grab"></div><div id="sheetBody"></div></section>
+<div id="toast" class="glass" role="status"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
